@@ -1,0 +1,1 @@
+Upload index.html, manifest.webmanifest, sw.js and the icons folder to the repository root. Then enable GitHub Pages from Settings > Pages > Deploy from a branch > main > /(root). This creates a separate PWA app shell whose links open the existing Blogger pages; it does not control the Blogger origin.
