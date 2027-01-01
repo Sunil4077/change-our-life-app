@@ -2,7 +2,7 @@
   "id": "./",
   "name": "CHANGE OUR LIFE – Christian Ministry",
   "short_name": "CHANGE OUR LIFE",
-  "description": "Faith • Hope • Love — Christian Ministry",
+  "description": "Faith • Hope • Love – Christian Ministry. Explore worship songs, Bible verses, Christian cinema, gallery and inspirational messages.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -22,5 +22,7 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "dir": "ltr",
+  "lang": "en"
 }
